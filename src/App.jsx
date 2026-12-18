@@ -9,25 +9,25 @@ const copy = {
   en: {
     nav: ['Welcome', 'Invitation', 'The day', 'Blessings'],
     shubham: 'శుభమస్తు',
-    welcomeLine: 'With the blessings of our elders…',
+    welcomeLine: 'A joyful family celebration',
     cordially: 'You are warmly invited to celebrate',
-    ceremonyOf: 'THE SEEMANTHAM CEREMONY OF',
+    ceremonyOf: 'SEEMANTHAM FUNCTION OF',
     together: 'Together with her husband,',
-    hostBy: 'With love and blessings,',
+    hostBy: 'With love and regards,',
     open: 'Open invitation',
     tap: 'Tap the golden seal to open',
     scroll: 'Scroll to explore',
     invitationTitle: 'A Little Miracle, A Lifetime of Love',
     invitationBody: 'A precious new chapter is unfolding. With hearts full of joy, we invite you to join our family as we celebrate Likhitha and the beautiful journey of motherhood. Your presence, affection and blessings will make this day truly special.',
     traditional: 'A note from our family',
-    cardLead: 'Our daughter-in-law…',
-    achyuthWife: 'Wife of Chi. Achyuth',
+    cardLead: 'Likhitha',
+    achyuthWife: 'Wife of Achyuth',
     seemantham: 'Seemantham ceremony',
     date: '25 December 2026',
     time: 'Time: 10:30 AM onwards',
     venueTel: 'Venue: Banquet Hall A/C, 3rd Floor, Hotel Prime Land, Railway Station Premises, Kurnool.',
     lunch: 'Lunch / Vindhu: 1:00 PM',
-    blessedBy: 'With the blessings of',
+    blessedBy: 'With love and regards,',
     detailsTitle: 'A Day Filled With Blessings',
     detailsIntro: 'Please join us for a morning of tradition, family and joyful new beginnings.',
     dateLabel: 'Date',
@@ -57,13 +57,13 @@ const copy = {
     blessingsTitle: 'With Love and Blessings',
     blessingsBody: 'Your presence and blessings will make this special occasion even more memorable. We warmly invite you and your family to join us in celebrating this beautiful milestone.',
     hosts: 'Your hosts',
-    hostOne: 'Smt. K. Vijaya Lalitha', hostTwo: 'Sri AVS Purushotham Rao',
+    hostOne: 'K. Vijaya Lalitha', hostTwo: 'AVS Purushotham Rao',
     hostsNote: 'With affection, prayers and heartfelt wishes,',
     rsvpTitle: "We Can't Wait to Celebrate With You!",
     rsvpBody: 'Please join us with your family. Your blessings are the most precious gift.',
     whatsapp: 'RSVP on WhatsApp',
     share: 'Share invitation',
-    closing: 'With love, and blessings for a beautiful new beginning',
+    closing: 'With love and regards, for a beautiful new beginning',
     footerDate: '25 December 2026 · Kurnool',
     guestFallback: 'Dear family and friends,',
     guestSuffix: 'Garu and Family,',
@@ -80,25 +80,25 @@ const copy = {
   te: {
     nav: ['స్వాగతం', 'ఆహ్వానం', 'వేడుక వివరాలు', 'ఆశీస్సులు'],
     shubham: 'శుభమస్తు',
-    welcomeLine: 'పెద్దల ఆశీస్సులతో…',
-    cordially: 'మాతో కలిసి ఈ శుభసందర్భాన్ని జరుపుకోవాలని',
+    welcomeLine: 'ఆనందభరిత కుటుంబ వేడుకకు హృదయపూర్వక ఆహ్వానం',
+    cordially: 'మాతో కలిసి ఈ శుభసందర్భాన్ని జరుపుకోవాలని కోరుతూ',
     ceremonyOf: 'సీమంత వేడుక',
-    together: 'భర్తతో కలిసి,',
-    hostBy: 'ఆప్యాయతతో, ఆశీస్సులతో,',
+    together: '',
+    hostBy: 'ప్రేమతో, శుభాకాంక్షలతో,',
     open: 'ఆహ్వాన పత్రికను తెరవండి',
     tap: 'బంగారు ముద్రను తాకి ఆహ్వానాన్ని తెరవండి',
     scroll: 'మరిన్ని వివరాల కోసం స్క్రోల్ చేయండి',
     invitationTitle: 'ఒక చిన్న అద్భుతం… జీవితాంతం నిలిచే ప్రేమ',
     invitationBody: 'మన కుటుంబంలో ఒక అందమైన కొత్త అధ్యాయం ఆరంభమవుతోంది. మాతృత్వపు మధుర ప్రయాణాన్ని ప్రారంభిస్తున్న లిఖితకు ప్రేమతో, ఆనందంతో ఆశీస్సులు అందించేందుకు మీరందరూ మా వెంట ఉండాలని మనస్ఫూర్తిగా ఆహ్వానిస్తున్నాము. మీ రాక, ఆప్యాయత, ఆశీస్సులు ఈ రోజును మరింత ప్రత్యేకంగా మార్చుతాయి.',
     traditional: 'మా కుటుంబ ఆహ్వానం',
-    cardLead: 'మా కోడలు..',
-    achyuthWife: 'చి. ఆచ్యుత్ సతీమణి',
+    cardLead: 'లిఖిత',
+    achyuthWife: 'అచ్యుత్‌తో కలిసి',
     seemantham: 'సీమంత వేడుక..',
     date: '25 డిసెంబర్ 2026',
     time: 'సమయం: ఉదయం 10.30 గంటల నుండి',
     venueTel: 'వేదిక: బాంక్వెట్ హాల్, ఏ/సి, 3వ అంతస్తు, హోటల్ ప్రైమ్ ల్యాండ్, రైల్వే స్టేషన్ ప్రాంగణం, కర్నూలు.',
     lunch: 'విందు: మధ్యాహ్నం 1.00 గంటలకు',
-    blessedBy: 'ఆశీర్వదించువారు:',
+    blessedBy: 'ప్రేమతో, శుభాకాంక్షలతో,',
     detailsTitle: 'ఆశీస్సులతో నిండిన వేడుక',
     detailsIntro: 'సంప్రదాయం, కుటుంబం, ఆనందం నిండిన ఈ శుభ సందర్భానికి విచ్చేయండి.',
     dateLabel: 'తేదీ',
@@ -128,13 +128,13 @@ const copy = {
     blessingsTitle: 'ప్రేమతో… ఆశీస్సులతో…',
     blessingsBody: 'మీరు కుటుంబ సమేతంగా విచ్చేసి మీ ఆశీస్సులు అందిస్తే ఈ శుభసందర్భం మరింత మధురంగా మారుతుంది. ఈ అందమైన వేడుకలో మాతో కలిసి ఆనందాన్ని పంచుకోవాలని మనస్ఫూర్తిగా ఆహ్వానిస్తున్నాము.',
     hosts: 'ఆహ్వానిస్తున్నవారు',
-    hostOne: 'శ్రీమతి కె. విజయ లలిత', hostTwo: 'శ్రీ ఏ.వి.ఎస్. పురుషోత్తం రావు',
+    hostOne: 'కె. విజయ లలిత', hostTwo: 'ఏ.వి.ఎస్. పురుషోత్తం',
     hostsNote: 'ఆప్యాయతతో, ప్రార్థనలతో, హృదయపూర్వక శుభాకాంక్షలతో,',
     rsvpTitle: 'మీ రాక కోసం ఎదురుచూస్తున్నాము!',
     rsvpBody: 'కుటుంబ సమేతంగా విచ్చేయండి. మీ ఆశీస్సులే మాకు అమూల్యమైన కానుక.',
     whatsapp: 'వాట్సాప్ ద్వారా స్పందించండి',
     share: 'ఆహ్వానాన్ని పంచుకోండి',
-    closing: 'ప్రేమతో… కొత్త ఆరంభానికి శుభాశీస్సులతో',
+    closing: 'ప్రేమతో… కొత్త ఆరంభానికి శుభాకాంక్షలతో',
     footerDate: '25 డిసెంబర్ 2026 · కర్నూలు',
     guestFallback: 'ప్రియమైన కుటుంబ సభ్యులకు, స్నేహితులకు,',
     guestSuffix: 'గారికి మరియు కుటుంబ సభ్యులకు,',
@@ -285,6 +285,21 @@ function App() {
     }
   }, []);
 
+  useEffect(() => {
+    const pauseWhenHidden = () => {
+      if (document.visibilityState === 'hidden' && audioRef.current) {
+        audioRef.current.pause();
+        setMusicOn(false);
+      }
+    };
+    document.addEventListener('visibilitychange', pauseWhenHidden);
+    window.addEventListener('pagehide', pauseWhenHidden);
+    return () => {
+      document.removeEventListener('visibilitychange', pauseWhenHidden);
+      window.removeEventListener('pagehide', pauseWhenHidden);
+    };
+  }, []);
+
   const admin = params.get('admin') === '1';
   const t = copy[lang];
   const dateLabel = lang === 'te' ? 'శుక్రవారం, 25 డిసెంబర్ 2026' : 'Friday, 25 December 2026';
@@ -311,20 +326,24 @@ function App() {
 
   useEffect(() => {
     if (!opened) return undefined;
-    const scroller = document.querySelector('.site-main');
-    if (!scroller) return undefined;
+    // The document viewport is the real scroll root. The previous fixed
+    // .site-main scroller + section-sized snap rules made tall chapters clip.
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
       });
-    }, { root: scroller, threshold: 0.12 });
+    }, { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach((node) => revealObserver.observe(node));
 
     const chapterObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) setActive(entry.target.dataset.section);
-      });
-    }, { root: scroller, threshold: 0.58 });
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible?.target.dataset.section) setActive(visible.target.dataset.section);
+    }, { root: null, rootMargin: '-118px 0px -48% 0px', threshold: [0.05, 0.15, 0.3, 0.5] });
     sectionIds.forEach((id) => {
       const section = document.getElementById(id);
       if (section) chapterObserver.observe(section);
@@ -369,7 +388,20 @@ function App() {
     setActive(id);
   };
 
-  const eventDescription = lang === 'te' ? 'సీమంత వేడుక ఉదయం 10:30 గంటల నుండి. విందు మధ్యాహ్నం 1:00 గంటలకు. ఆహ్వానిస్తున్నవారు: శ్రీమతి కె. విజయ లలిత, శ్రీ ఏ.వి.ఎస్. పురుషోత్తం రావు.' : 'Seemantham ceremony at 10:30 AM onwards. Lunch / Vindhu at 1:00 PM. Hosts: Smt. K. Vijaya Lalitha and Sri AVS Purushotham Rao.';
+  const switchLanguage = () => {
+    const nextLanguage = lang === 'en' ? 'te' : 'en';
+    setLang(nextLanguage);
+    // When changing languages, take visitors back to the beginning so they
+    // can read the complete invitation in the newly selected language.
+    if (opened) {
+      setActive('welcome');
+      window.requestAnimationFrame(() => {
+        document.getElementById('welcome')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  };
+
+  const eventDescription = lang === 'te' ? 'సీమంత వేడుక ఉదయం 10:30 గంటల నుండి. విందు మధ్యాహ్నం 1:00 గంటలకు. ఆహ్వానిస్తున్నవారు: కె. విజయ లలిత, ఏ.వి.ఎస్. పురుషోత్తం.' : 'Seemantham function at 10:30 AM onwards. Lunch / Vindhu at 1:00 PM. Hosts: K. Vijaya Lalitha and AVS Purushotham Rao.';
   const downloadCalendar = () => {
     const ics = [
       'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Likhitha Seemantham//Invitation//EN', 'CALSCALE:GREGORIAN',
@@ -420,7 +452,7 @@ function App() {
   const shareInvitation = async () => {
     const shareData = {
       title: lang === 'te' ? 'లిఖిత సీమంత వేడుక' : "Likhitha's Seemantham",
-      text: lang === 'te' ? '25 డిసెంబర్ 2026న కర్నూలులో జరిగే లిఖిత సీమంత వేడుకకు విచ్చేయండి.' : 'Join us for Likhitha and AVS Sai Achyuth’s Seemantham Veduka on 25 December 2026 in Kurnool.',
+      text: lang === 'te' ? '25 డిసెంబర్ 2026న కర్నూలులో జరిగే లిఖిత సీమంత వేడుకకు విచ్చేయండి.' : 'Join us for Likhitha and Achyuth’s Seemantham Veduka on 25 December 2026 in Kurnool.',
       url: invitationUrl,
     };
     try {
@@ -446,6 +478,7 @@ function App() {
           <BotanicalCorner className="envelope-flower envelope-flower-left" />
           <BotanicalCorner className="envelope-flower envelope-flower-right" />
           <div className="envelope-content">
+            <img className="ganesha-mark" src={`${import.meta.env.BASE_URL}artwork/ganesha-gold.webp`} alt="" aria-hidden="true" />
             <p className="eyebrow envelope-kicker">{t.welcomeLine}</p>
             <div className="envelope" role="group" aria-label="Sealed Seemantham invitation">
               <div className="envelope-letter">
@@ -478,7 +511,7 @@ function App() {
         <nav className="main-nav" aria-label="Main navigation">
           {sectionIds.map((id, i) => <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} onClick={(e) => { e.preventDefault(); goTo(id); }}>{t.nav[i]}</a>)}
         </nav>
-        <button className="language-toggle" onClick={() => setLang(lang === 'en' ? 'te' : 'en')} aria-label="Switch language">{lang === 'en' ? <><strong>EN</strong><span>/</span> తెలుగు</> : <>EN <span>/</span> <strong>తెలుగు</strong></>}</button>
+        <button className="language-toggle" onClick={switchLanguage} aria-label="Switch language">{lang === 'en' ? <><strong>EN</strong><span>/</span> తెలుగు</> : <>EN <span>/</span> <strong>తెలుగు</strong></>}</button>
         <div className="chapter-progress" aria-hidden="true"><span style={{ width: `${((sectionIds.indexOf(active) + 1) / sectionIds.length) * 100}%` }} /></div>
       </header>
 
@@ -492,16 +525,16 @@ function App() {
           <div className="floating-petals" aria-hidden="true">{Array.from({ length: 15 }, (_, i) => <i key={i} style={{ '--i': i, left: `${(i * 23 + 5) % 100}%`, '--fall-duration': `${12 + (i % 4) * 2}s`, '--fall-delay': `${i * -1.4}s`, '--drift': `${((i % 7) - 3) * 18}px` }} />)}</div>
           <div className="hero-grid">
             <div className="hero-copy reveal">
-              <span className="ornament-top">✧ &nbsp; శుభమస్తు &nbsp; ✧</span>
+              <span className="ornament-top">✧ &nbsp; {t.shubham} &nbsp; ✧</span>
               <p className="eyebrow">{t.welcomeLine}</p>
-              <p className="hero-invite-line">{t.cordially}</p>
+              {lang === 'en' && <p className="hero-invite-line">{t.cordially}</p>}
               <p className="eyebrow hero-overline">{t.ceremonyOf}</p>
-              <h1>{lang === 'te' ? <em>చి.కు.సౌ. లిఖిత</em> : <>Ms. <em>Likhitha</em></>}</h1>
-              <p className="hero-together">{t.together}</p>
-              <h2 className="hero-partner">{lang === 'te' ? 'ఏ.వి.ఎస్. సాయి ఆచ్యుత్' : 'AVS Sai Achyuth'}</h2>
+              <h1>{lang === 'te' ? <em>చి.సౌ. లిఖిత</em> : <em>Likhitha</em>}</h1>
+              {lang === 'en' && <p className="hero-together">{t.together}</p>}
+              {lang === 'te' ? <h2 className="hero-partner telugu-partner"><span>చి. అచ్యుత్</span><small>దంపతుల</small></h2> : <h2 className="hero-partner">Achyuth</h2>}
               <FloralRule />
-              <p className="guest-greeting"><Greeting name={guest} lang={lang} t={t} /></p>
-              <p className="hero-guest-line">{t.guestLine}</p>
+              <p className="guest-greeting">{lang === 'te' && !guest ? 'ప్రియమైన కుటుంబ సభ్యులకు, స్నేహితులకు,' : <Greeting name={guest} lang={lang} t={t} />}</p>
+              <p className="hero-guest-line">{lang === 'te' ? 'మాతో కలిసి ఈ శుభసందర్భాన్ని జరుపుకోవాలని కోరుతూ' : t.guestLine}</p>
               <p className="hero-hostline">{t.hostBy}<br /><strong>{t.hostOne}</strong><br /><strong>{t.hostTwo}</strong></p>
               <button className="text-link" onClick={() => goTo('invitation')}>{t.scroll} <span>↓</span></button>
             </div>
@@ -528,7 +561,7 @@ function App() {
               <p>{lang === 'te' ? 'మా కోడలు లిఖిత సీమంత వేడుకకు విచ్చేసి మీ ప్రేమను, ఆశీస్సులను అందించవలసిందిగా మనస్ఫూర్తిగా ఆహ్వానిస్తున్నాము.' : 'With joyful hearts, we invite you to bless Likhitha as she celebrates this beautiful new chapter. Your presence and blessings will make the day even more special.'}</p>
               <div className="invitation-family-note">
                 <span>❧</span>
-                <strong>{lang === 'te' ? 'మా కోడలు · చి. ఆచ్యుత్ సతీమణి' : 'Our beloved Likhitha, with her husband AVS Sai Achyuth'}</strong>
+                <strong>{lang === 'te' ? 'లిఖిత · అచ్యుత్ దంపతులు' : 'Likhitha and Achyuth'}</strong>
                 <span>❧</span>
               </div>
               <p className="invitation-hostline">{t.hostBy}<br /><strong>{t.hostOne}</strong><br /><strong>{t.hostTwo}</strong></p>
@@ -538,6 +571,12 @@ function App() {
               <img src={`${import.meta.env.BASE_URL}artwork/seemantham-swing.webp`} alt="Illustration of Likhitha and Achyuth together on a flower-decorated swing for Seemantham" />
               <figcaption>{lang === 'te' ? 'మాతృత్వపు మధుర ప్రయాణం' : 'A beautiful new chapter begins'}</figcaption>
             </figure>
+          </div>
+          <div className="memory-gallery" aria-label={lang === 'te' ? 'కుటుంబ చిత్రాలు' : 'Family storybook illustrations'}>
+            <figure className="memory-photo memory-photo-portrait"><div className="memory-photo-image-frame"><img src={`${import.meta.env.BASE_URL}artwork/likhitha-portrait.webp`} alt="Likhitha in traditional festive attire" loading="lazy" /></div><figcaption>{lang === 'te' ? 'లిఖిత మధుర క్షణం' : 'A moment to cherish'}</figcaption></figure>
+            <figure className="memory-photo memory-photo-couple"><div className="memory-photo-image-frame"><img src={`${import.meta.env.BASE_URL}artwork/couple-family.webp`} alt="Likhitha and Achyuth together" loading="lazy" /></div><figcaption>{lang === 'te' ? 'కుటుంబ ఆనందం' : 'Together in joy'}</figcaption></figure>
+            <figure className="memory-photo memory-photo-blessing"><div className="memory-photo-image-frame"><img src={`${import.meta.env.BASE_URL}artwork/couple-blessing.webp`} alt="Likhitha and Achyuth celebrating their new chapter" loading="lazy" /></div><figcaption>{lang === 'te' ? 'కొత్త ఆరంభం' : 'A beautiful beginning'}</figcaption></figure>
+            <figure className="memory-photo memory-photo-keepsakes"><div className="memory-photo-image-frame"><img src={`${import.meta.env.BASE_URL}artwork/baby-keepsakes.webp`} alt="Watercolour keepsakes celebrating the new arrival" loading="lazy" /></div><figcaption>{lang === 'te' ? 'చిట్టి అద్భుతం కోసం' : 'For the little miracle'}</figcaption></figure>
           </div>
           <BotanicalCorner className="invitation-corner" />
           <div className="invitation-petals" aria-hidden="true"><i/><i/><i/><i/><i/><i/></div>
@@ -578,7 +617,7 @@ function App() {
           <div className="section-shell closing-shell">
             <div className="rsvp-medallion reveal">✧</div>
             <div className="closing-copy reveal">
-              <p className="eyebrow">{lang === 'te' ? 'ఆప్యాయతతో · ఆశీస్సులతో' : 'WITH LOVE & BLESSINGS'}</p>
+              <p className="eyebrow">{lang === 'te' ? 'ప్రేమతో · శుభాకాంక్షలతో' : 'WITH LOVE & REGARDS'}</p>
               <h2>{lang === 'te' ? 'మీకు సాదర స్వాగతం' : 'We look forward to welcoming you'}</h2>
               <FloralRule />
               <p className="closing-affection">{lang === 'te' ? 'ఆప్యాయతతో, ప్రార్థనలతో, హృదయపూర్వక శుభాకాంక్షలతో,' : 'With affection, prayers and heartfelt wishes,'}</p>
